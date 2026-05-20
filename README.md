@@ -23,3 +23,7 @@ A simple web application that fetches random quotes from an external API and dis
 - Asynchronous JavaScript
 - DOM manipulation
 - fetch() and async/await
+
+## Live Demo
+
+🔗 https://dasari-saniya.github.io/random-quote-generator/
