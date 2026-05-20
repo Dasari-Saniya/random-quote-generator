@@ -26,4 +26,5 @@ A simple web application that fetches random quotes from an external API and dis
 
 ## Live Demo
 
-🔗 https://dasari-saniya.github.io/random-quote-generator/
+https://random-quote-generator-pink-gamma.vercel.app/
+
